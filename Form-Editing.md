@@ -85,3 +85,20 @@ Example: slide 4.1
 `name` should be set to `answer[x]` where _x_ increases sequentially.  Options are presented in a list.
 
 Saving checkbox answers requires support to be written in to the slide save code.
+
+## Optional selection panels within pages
+
+Similar to slide 1.3 in the original alidade content, single-option buttons can be used to show or hide information regions (and form elements) in a slide.
+
+```[--choicebutton|<name>|<title>--]```
+
+Creates a button with the internal identifier _name_ and the title _title_.
+Multiple buttons can be placed on the same line in the text editor to show a row of buttons.
+
+```
+[--choicepanel|<name>--]
+(some content)
+[--endchoicepanel--]
+```
+
+Slide content enclosed within a `[--choicepanel--]` will only be shown when a button with the same _name_ identifier is selected.  The choice of button is persisted when the user moves between slides, and the corresponding content is shown when they revisit a slide.
