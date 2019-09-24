@@ -55,26 +55,19 @@ The column widths are standard bootstrap.  `col-md-x` should total 12 for each r
 Example: slide 4.1
 
 ```
+[--check|<name>|<title>--]
+```
+
+```
 <ul>
     <li>
-        <div class="checkbox">
-             <input type="checkbox" name="answer[1]" id="checkbox42-1" value="Advising on how to choose or use a tool"> Advising on how to choose or use a tool
-        </div>
+       [--check|answer[1]|Advising on how to choose or use a tool--]
     </li>
     <li>
-        <div class="checkbox">
-             <input type="checkbox" name="answer[2]" id="checkbox42-1" value="Building a tool"> Building a tool 
-        </div>
+       [--check|answer[2]|Building a tool--]
     </li>
     <li>
-         <div class="checkbox">
-            <input type="checkbox" name="answer[3]" id="checkbox42-1" value="Help adapting an existing tool"> Help adapting an existing tool
-        </div>
-    </li>
-    <li>
-        <div class="checkbox">
-             <input type="checkbox" name="answer[4]" id="checkbox42-1" value="Implementing and managing a tool"> Implementing and managing a tool
-         </div>
+       [--check|answer[2]|Help adapting an existing tool--]
     </li>
 </ul>
 
