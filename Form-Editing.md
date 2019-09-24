@@ -21,34 +21,32 @@ These placeholders can be used to render multiple textareas in a single slide.  
 
 Example: slide 2.6 in original Alidade content
 
+Radio buttons are added with the `[--radio]` macro.
+
+There are two parameters:
+* symbolic name
+* display title
+
+```
+[--radio|<value>|<title>--]
+
+e.g
+[--radio|option1|Choose Option 1--]
+```
+
 ```
 <div class="row">
     <div class="col-md-4">
-        <div class="radio">
-            <label>
-                <input name="choice" class="choice" id="choice26-1" value="Existing tool" type="radio"> Use existing tool
-            </label>
-        </div>
+       [--radio|option1|My Option 1--]
     </div>
     <div class="col-md-4">
-        <div class="radio">
-            <label>
-                <input name="choice" class="choice" id="choice26-2" value="Adapt existing tool" type="radio"> Adapt existing tool
-            </label>
-        </div>
-    </div>
-    <div class="col-md-4">
-        <div class="radio">
-            <label>
-                <input name="choice" class="choice" id="choice26-3" value="New tool" type="radio"> Build new tool
-            </label>
-        </div>
+       [--radio|option2|My Option 2--]
     </div>
 </div>
 
 ```
 
-Radio button markup is added to the slide content directly (using source mode in the WYSIWYG editor;  `</>` in the toolbar).  The value of the `id=""` attributes can be set to anything as long as it is unique for each input.  The `name` and `class`  attributes should be set to `choice`.
+The first parameter (`option1`) is the value saved to the database.
 
 The column widths are standard bootstrap.  `col-md-x` should total 12 for each row.
 
