@@ -12,7 +12,7 @@
   * required installation of php-mbstring and php-dom packages
 * Added form markup doc (in github wiki)
 
-* Placeholder (macros) added for checkboxes and radio buttons :: 
+* Placeholder (macros) added for checkboxes and radio buttons :: **done**
   * Described on form editing page
 
 # Issues
