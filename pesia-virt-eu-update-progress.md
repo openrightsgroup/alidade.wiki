@@ -12,6 +12,9 @@
   * required installation of php-mbstring and php-dom packages
 * Added form markup doc (in github wiki)
 
+* Placeholder (macros) added for checkboxes and radio buttons :: 
+  * Described on form editing page
+
 # Issues
 
 * PDF output has a lot of hard-coded content (duplicating some of the slide text from the database).
