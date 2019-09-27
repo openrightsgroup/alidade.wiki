@@ -99,7 +99,7 @@ Slide content enclosed within a `[--choicepanel--]` will only be shown when a bu
 
 ## Sideboxes
 
- [--box|type--]content[--endbox--]
+`[--box|<type>--]content[--endbox--]`
 
 You can create boxes that can go pretty much everywhere you want. Supported values for type 
 
