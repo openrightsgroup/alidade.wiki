@@ -105,8 +105,13 @@ You can create boxes that can go pretty much everywhere you want. Supported valu
 
 
 Light blue — `[--box|questions--]content[--endbox--]`
+
+
 Grey — `[--box|example--]content[--endbox--]`
+
 Green — `[--box|casestudy--]content[--endbox--]`
+
 Purple — `[--box|research--]content[--endbox--]`
+
 Orange — `[--box|tips--]content[--endbox--]`
 
