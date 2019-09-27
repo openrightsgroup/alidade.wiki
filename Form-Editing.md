@@ -95,3 +95,18 @@ Multiple buttons can be placed on the same line in the text editor to show a row
 ```
 
 Slide content enclosed within a `[--choicepanel--]` will only be shown when a button with the same _name_ identifier is selected.  The choice of button is persisted when the user moves between slides, and the corresponding content is shown when they revisit a slide.
+
+
+## Sideboxes
+
+ [--box|type--]content[--endbox--]
+
+You can create boxes that can go pretty much everywhere you want. Supported values for type 
+
+
+Light blue — `[--box|questions--]content[--endbox--]`
+Grey — `[--box|example--]content[--endbox--]`
+Green — `[--box|casestudy--]content[--endbox--]`
+Purple — `[--box|research--]content[--endbox--]`
+Orange — `[--box|tips--]content[--endbox--]`
+
