@@ -107,6 +107,7 @@ You chose option 1
 [--choicepanel|panel2--]
 You chose option 2
 [--endchoicepanel--]
+```
 
 ## Sideboxes
 
