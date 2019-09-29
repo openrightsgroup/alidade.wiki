@@ -96,6 +96,17 @@ Multiple buttons can be placed on the same line in the text editor to show a row
 
 Slide content enclosed within a `[--choicepanel--]` will only be shown when a button with the same _name_ identifier is selected.  The choice of button is persisted when the user moves between slides, and the corresponding content is shown when they revisit a slide.
 
+### Example
+
+```
+[--choicebutton|panel1|Option 1--][--choicebutton|panel2|Option 2--]
+
+[--choicepanel|panel1--]
+You chose option 1
+[--endchoicepanel--]
+[--choicepanel|panel2--]
+You chose option 2
+[--endchoicepanel--]
 
 ## Sideboxes
 
