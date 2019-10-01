@@ -127,3 +127,7 @@ Purple — `[--box|research--]content[--endbox--]`
 
 Orange — `[--box|tips--]content[--endbox--]`
 
+
+Sideboxes we have so far:
+* Example
+* Context
