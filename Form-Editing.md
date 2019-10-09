@@ -17,7 +17,7 @@ Renders a single textarea for long text answers.
 ```
 Example: slide 1.3 in original Alidade content (sort of)
 
-These placeholders can be used to render multiple textareas in a single slide.  Note that the counters must be sequential.  
+These placeholders can be used to render multiple textareas in a single slide.  Note that the counters must be sequential.  The counters can start at 0 or 1.
 
 ## Radio buttons
 
@@ -52,6 +52,8 @@ The first parameter (`option1`) is the value saved to the database.
 
 The column widths are standard bootstrap.  `col-md-x` should total 12 for each row.
 
+Currently there can only be one set of radio buttons on a slide (with all radio buttons being mutually exclusive), but this is likely to change soon.
+
 ## Option checkboxes
 
 Example: slide 4.1
@@ -63,21 +65,18 @@ Example: slide 4.1
 ```
 <ul>
     <li>
-       [--check|answer[1]|Advising on how to choose or use a tool--]
+       [--check|advise|Advising on how to choose or use a tool--]
     </li>
     <li>
-       [--check|answer[2]|Building a tool--]
+       [--check|building|Building a tool--]
     </li>
     <li>
-       [--check|answer[2]|Help adapting an existing tool--]
+       [--check|adapting|Help adapting an existing tool--]
     </li>
 </ul>
 
 ```
-
-`name` should be set to `answer[x]` where _x_ increases sequentially.  Options are presented in a list.
-
-Saving checkbox answers requires support to be written in to the slide save code.
+Checkboxes should be given a unique name, and do not require square-bracketed suffixes any more.
 
 ## Optional selection panels within pages
 
