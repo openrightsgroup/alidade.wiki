@@ -63,6 +63,7 @@ Example: slide 4.1
 ```
 
 ```
+<p>I am looking for advice on:</p>
 <ul>
     <li>
        [--check|advise|Advising on how to choose or use a tool--]
@@ -76,7 +77,24 @@ Example: slide 4.1
 </ul>
 
 ```
-Checkboxes should be given a unique name, and do not require square-bracketed suffixes any more.
+Checkboxes that are not directly related should be given a unique name.  If you are using a set of checkboxes as a multi-select option (i.e. "check all that apply"), then use a single name followed by square brackets.
+
+```
+<p>I will be collecting data on:</p>
+<ul>
+    <li>
+       [--check|topic[]|Some stuff--]
+    </li>
+    <li>
+       [--check|topic[]|Physical Characteristics--]
+    </li>
+    <li>
+       [--check|topic[]|Behaviour--]
+    </li>
+</ul>
+
+
+```
 
 ## Optional selection panels within pages
 
