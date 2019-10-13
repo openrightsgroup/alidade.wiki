@@ -148,3 +148,19 @@ Orange — `[--box|tips--]content[--endbox--]`
 Sideboxes we have so far:
 * Example
 * Context
+
+## Previous Answer
+
+To insert a box containing the answer to a previous question
+
+```
+[--prev|<step>.<slide>|<field>--]
+```
+
+Example:
+
+```
+[--prev|1.1|answer--]
+```
+
+Can display the message "Previous content not found" if the user has not completed this slide yet.
