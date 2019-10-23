@@ -126,6 +126,13 @@ You chose option 2
 [--endchoicepanel--]
 ```
 
+## Array items
+
+```
+[--array|<name>--]
+```
+
+Renders a list of text boxes, with a hover toolbar to add/remove/reorder entries.
 ## Sideboxes
 
 `[--box|<type>--]content[--endbox--]`
@@ -164,3 +171,4 @@ Example:
 ```
 
 Can display the message "Previous content not found" if the user has not completed this slide yet.
+
