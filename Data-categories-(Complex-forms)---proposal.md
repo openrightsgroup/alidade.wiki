@@ -11,3 +11,7 @@ Contains an `[--alpaca|1.1--]` placeholder, which requests a form document from 
 The form document is produced by server-side code using the answers from 1.1.  The rendered form contains a set of fields, repeated for each of the data categories.  Each set of fields is enclosed in an expander (sliding down from a heading).
 
 Using one step per data category might be a possibility, but the code for the index in the left column won't handle it very well, and the user navigation could be a bit confusing.
+
+## Demo screenshot
+
+![](collapser.png)
