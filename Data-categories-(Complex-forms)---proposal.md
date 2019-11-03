@@ -15,3 +15,45 @@ Using one step per data category might be a possibility, but the code for the in
 ## Demo screenshot
 
 ![](collapser.png)
+
+## Source json
+
+```json
+{
+    "title": "Data sources",
+    "description": "About your data sources",
+    "type": "object",
+    "properties": {
+      "group1": {
+        "title": "Group1",
+        "type": "object",
+        "properties": {
+          "lawful_basis":{
+            "type":"string",
+            "title":"Which of the following lawful bases do you rely on?",
+            "required": true,
+            "enum":[
+                "Consent",
+                "Legal obligation",
+                "Vital interests",
+                "Public task",
+                "Legitimate interests",
+                "Special category data",
+                "Criminal office data"
+            ]
+          },
+          "consent":{
+            "type":"string",
+            "title":"Is a freely given, specific, informed and unambiguous consent of data subjects required in order to proceed with the processing?",
+            "required": true,
+            "enum": ["Yes","No"]
+          }
+        }
+      }
+    }
+
+}
+
+```
+
+The server-side code duplicates the `group` key for each of the selected data categories.
