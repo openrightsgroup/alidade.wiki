@@ -48,7 +48,7 @@ e.g
 
 ```
 
-The first parameter (`option1`) is the value saved to the database.
+The first parameter (`option1`) is the value saved to the database. Every radio button on a slide should have a unique name.
 
 The column widths are standard bootstrap.  `col-md-x` should total 12 for each row.
 
@@ -77,7 +77,7 @@ Example: slide 4.1
 </ul>
 
 ```
-Checkboxes that are not directly related should be given a unique name.  If you are using a set of checkboxes as a multi-select option (i.e. "check all that apply"), then use a single name followed by square brackets.
+Checkboxes that are not directly related must be given a unique name.  If you are using a set of checkboxes as a multi-select option (i.e. "check all that apply"), then use a single name followed by square brackets.
 
 ```
 <p>I will be collecting data on:</p>
