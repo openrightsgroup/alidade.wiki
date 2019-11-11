@@ -25,34 +25,37 @@ Example: slide 2.6 in original Alidade content
 
 Radio buttons are added with the `[--radio]` macro.
 
-There are two parameters:
+There are three parameters:
+* field name
 * symbolic name
 * display title
 
 ```
-[--radio|<value>|<title>--]
+[--radio|<name>|<value>|<title>--]
 
 e.g
-[--radio|option1|Choose Option 1--]
+[--radio|optionfield|option1|Choose Option 1--]
+[--radio|optionfield|option2|Choose Option 2--]
 ```
 
 ```
 <div class="row">
     <div class="col-md-4">
-       [--radio|option1|My Option 1--]
+       [--radio|chosen|option1|My Option 1--]
     </div>
     <div class="col-md-4">
-       [--radio|option2|My Option 2--]
+       [--radio|chosen|option2|My Option 2--]
     </div>
 </div>
 
 ```
+The first parameter (`chosen`) is a field name.  Only one option can be chosen from a set within a given field.
 
-The first parameter (`option1`) is the value saved to the database. Every radio button on a slide should have a unique name.
+The second parameter (`option1`) is the value saved to the database. Every radio button value within a given set should have a unique name.
+
+The third parameter is the label shown alongside the radio button.
 
 The column widths are standard bootstrap.  `col-md-x` should total 12 for each row.
-
-Currently there can only be one set of radio buttons on a slide (with all radio buttons being mutually exclusive), but this is likely to change soon.
 
 ## Option checkboxes
 
