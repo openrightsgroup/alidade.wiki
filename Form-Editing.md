@@ -32,26 +32,37 @@ There are three parameters:
 
 ```
 [--radio|<name>|<value>|<title>--]
-
-e.g
-[--radio|optionfield|option1|Choose Option 1--]
-[--radio|optionfield|option2|Choose Option 2--]
 ```
 
+#### Do you share or disclose personal data to any other people or organisations?
 ```
 <div class="row">
     <div class="col-md-4">
-       [--radio|chosen|option1|My Option 1--]
+[--radio|share_personal_data|yes|Yes--]
     </div>
     <div class="col-md-4">
-       [--radio|chosen|option2|My Option 2--]
+[--radio|share_personal_data|no|No--]
     </div>
 </div>
 
 ```
-The first parameter (`chosen`) is a field name.  Only one option can be chosen from a set within a given field.
 
-The second parameter (`option1`) is the value saved to the database. Every radio button value within a given set should have a unique name.
+#### Does the project involve transfers of personal data outside the EU or EEA?
+```
+<div class="row">
+    <div class="col-md-4">
+[--radio|share_outside_eu|yes|Yes--]
+    </div>
+    <div class="col-md-4">
+[--radio|share_outside_eu|no|No--]
+    </div>
+</div>
+
+```
+
+The first parameter (`share_outside_eu`) is a field name.  Radio buttons are grouped into sets which share the same field name. Only one option can be chosen from a set with a given name. 
+
+The second parameter (`yes`/`no`) is the value saved to the database. Every radio button value within a given set should have a unique name.
 
 The third parameter is the label shown alongside the radio button.
 
