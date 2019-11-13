@@ -2,6 +2,9 @@
 - [Radio buttons](#radio-buttons)
 - [Option checkboxes](#option-checkboxes)
 - [Optional selection panels within pages](#optional-selection-panels-within-pages)
+- [Sideboxes](#sideboxes)
+- [Array](#array-items)
+- [Previous Answer](#previous-answer)
 
 Currently, the markup for the form contained in a slide is contained within the slide body itself.
 
