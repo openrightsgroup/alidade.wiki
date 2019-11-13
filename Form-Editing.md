@@ -1,4 +1,9 @@
-
+- [Text areas](#text-areas)
+- [Radio buttons](#radio-buttons)
+		- [Do you share or disclose personal data to any other people or organisations?](#do-you-share-or-disclose-personal-data-to-any-other-people-or-organisations)
+		- [Does the project involve transfers of personal data outside the EU or EEA?](#does-the-project-involve-transfers-of-personal-data-outside-the-eu-or-eea)
+- [Option checkboxes](#option-checkboxes)
+- [Optional selection panels within pages](#optional-selection-panels-within-pages)
 
 Currently, the markup for the form contained in a slide is contained within the slide body itself.
 
@@ -185,4 +190,3 @@ Example:
 ```
 
 Can display the message "Previous content not found" if the user has not completed this slide yet.
-
