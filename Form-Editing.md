@@ -5,6 +5,7 @@
 - [Sideboxes](#sideboxes)
 - [Array](#array-items)
 - [Previous Answer](#previous-answer)
+- [Alpaca form](#alpaca-form)
 
 Currently, the markup for the form contained in a slide is contained within the slide body itself.
 
@@ -191,3 +192,15 @@ Example:
 ```
 
 Can display the message "Previous content not found" if the user has not completed this slide yet.
+
+## Alpaca form
+
+```
+[--alpaca|<id>--]
+```
+
+Loads a custom form from app/controller/forms/<id>.json.  The current saved data is passed into the form.
+
+Additional forms can be added to the codebase as files, and placed into slides using this placeholder tag.
+
+Some custom transformation can be carried out before the form is rendered, but this needs to be written into the /project/form/ controller method.
