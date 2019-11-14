@@ -201,6 +201,12 @@ Can display the message "Previous content not found" if the user has not complet
 
 Loads a custom form from app/controller/forms/<id>.json.  The current saved data is passed into the form.
 
+### Example
+
+Example for slide 2.2 (which uses answers from 2.1):
+```
+[--alpaca|2.2--]
+```
 Additional forms can be added to the codebase as files, and placed into slides using this placeholder tag.
 
 Some custom transformation can be carried out before the form is rendered, but this needs to be written into the /project/form/ controller method.
