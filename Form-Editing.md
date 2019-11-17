@@ -147,6 +147,19 @@ You chose option 2
 [--endchoicepanel--]
 ```
 
+### Nested choice panels
+
+In order to use choicepanels inside other choicepanels, the `endchoicepanel` placeholder needs to be supplied with a name that matches the opening placeholder, e.g:
+
+```
+[--choicepanel|mainchoice1--]
+  [--choicepanel|subchoice1--]
+  [--endchoicepanel|subchoice1--]    // note the name
+[--endchoicepanel|mainchoice1--]
+```
+
+Choice panel names must be unique within a slide.  If a nested choicepanel is used on a slide, then all choicepanels must supply the panel name in that slide.
+
 ## Array items
 
 ```
