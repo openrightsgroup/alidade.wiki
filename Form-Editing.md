@@ -190,6 +190,37 @@ Sideboxes we have so far:
 * Example
 * Context
 
+### Layout
+
+The slide presentation code has been overhauled to give a bit more control over the page layout of sideboxes.
+
+Sideboxes are now presented aligned with the paragraph that precedes them.  Paragraph/form content should now be entered in the slide editor before its corresponding sidebox, so that a new row can be created for each content-sidebox pairing.
+
+Example
+
+```
+<p>
+This is the introductory paragraph
+</p>
+<h3>Answer heading</h3>
+<p>
+[--answer--]
+</p>
+[--box|context--]
+This is the context sidebox for the entry field
+[--endbox--]
+<p>
+This is the next paragraph.  It will appear on a separate vertical row from the form and sidebox above.
+</p>
+[--box|context--]
+This is the sidebox for the second paragraph.
+[--endbox--]
+```
+
+
+
+
+
 ## Previous Answer
 
 To insert a box containing the answer to a previous question
