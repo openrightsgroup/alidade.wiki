@@ -217,7 +217,7 @@ This is the sidebox for the second paragraph.
 [--endbox--]
 ```
 
-
+![Sidebox visual](sidebox.png)
 
 
 
