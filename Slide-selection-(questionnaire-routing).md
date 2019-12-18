@@ -1,5 +1,5 @@
 
-There are two questions on the front page which affect which slides are relevant for the rest of the questionnaire.
+There are two questions on slide 1.1 which affect which slides are relevant for the rest of the questionnaire.
 
 To support this kind of routing, there is a small piece of custom code which runs when the user completes slide 1.1.  This establishes a "track" that the questionnaire will run on.
 
