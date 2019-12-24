@@ -21,7 +21,7 @@ Clone https://github.com/openrightsgroup/alidade.git into /var/www/html
 
 `cd /var/www/html`
 
-Run `php -f composer.phar` to install PHP library dependencies
+Run `php -f /root/composer.phar` to install PHP library dependencies
 
 Create /var/www/html/config/local.php:
 
