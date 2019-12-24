@@ -12,11 +12,15 @@
 ## Installation
 
 Download composer from https://getcomposer.org/installer to /root/composer-setup.php
+
 Run composer-setup.php
+
 Delete composer-setup.php
 
 Clone https://github.com/openrightsgroup/alidade.git into /var/www/html
+
 `cd /var/www/html`
+
 Run `php -f composer.phar` to install PHP library dependencies
 
 Create /var/www/html/config/local.php:
